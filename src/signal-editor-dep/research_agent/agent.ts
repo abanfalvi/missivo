@@ -71,6 +71,7 @@ const researchModel = new ChatOpenRouter({
     model: MODELS.RESEARCH_AGENT,
     temperature: .2,
     maxTokens: 4096,
+    maxRetries: 2
 })
 
 const SYSTEM_PROMPT = await readConfig("src/signal-editor-dep/research_agent/SYSTEM_PROMPT.md")
