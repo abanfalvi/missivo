@@ -51,7 +51,6 @@ const modelCallRetryMiddleware = modelRetryMiddleware({
 
 const notionUsersPiiGuard = createMiddleware({
   name: "userPiiGuardMiddleware",
-  // stateSchema: EditorAgentState.pick({ iterationCount: true, probeCount: true, summaryCount: true }),
 
   wrapToolCall: async (request, handler) => {
     const result = await handler(request);
